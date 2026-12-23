@@ -1,0 +1,42 @@
+name: RC1 private input validation
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: windows-2022
+    timeout-minutes: 20
+    env:
+      RC1_DOWNLOAD_URL: ${{ secrets.RC1_DOWNLOAD_URL }}
+    steps:
+      - name: Download private input and verify exact baseline
+        shell: powershell
+        run: |
+          $ErrorActionPreference='Stop'
+          if([string]::IsNullOrWhiteSpace($env:RC1_DOWNLOAD_URL)){throw 'Set repository Actions secret RC1_DOWNLOAD_URL first (private, temporary HTTPS direct-download URL).'}
+          try {$uri=[uri]$env:RC1_DOWNLOAD_URL} catch {throw 'Invalid input URL'}
+          if(!$uri.IsAbsoluteUri -or $uri.Scheme -ne 'https'){throw 'Require HTTPS input URL'}
+          $iso=Join-Path $env:RUNNER_TEMP 'rc1.iso'
+          $mounted=$false
+          try {
+            try { Invoke-WebRequest -UseBasicParsing -Uri $uri -OutFile $iso -ErrorAction Stop }
+            catch { throw 'Private RC1 download failed. Check access and expiry.' }
+            $hash=(Get-FileHash -LiteralPath $iso -Algorithm SHA256).Hash.ToLowerInvariant()
+            if((Get-Item -LiteralPath $iso).Length -ne 412385280 -or $hash -ne 'c6767aa2ad6971ffd725907fa0cd8709eb2ac72b2cc21e121eac0f646c7ca3e5'){throw 'RC1 size or SHA-256 mismatch'}
+            Write-Host "RC1 SHA-256 verified: $hash"
+            $disk=Mount-DiskImage -ImagePath $iso -PassThru
+            $mounted=$true
+            $vol=@($disk|Get-Volume|Where-Object DriveLetter)
+            if($vol.Count -ne 1){throw 'Expected one ISO volume'}
+            $root=$vol[0].DriveLetter+':\'
+            foreach($relative in 'Mr_Virus\MrVirus11ram.wim','boot\etfsboot.com','efi\microsoft\boot\efisys.bin'){
+              if(!(Test-Path -LiteralPath (Join-Path $root $relative))){throw "Missing RC1 file: $relative"}
+            }
+            & dism.exe /Get-WimInfo "/WimFile:$(Join-Path $root 'Mr_Virus\MrVirus11ram.wim')" /Index:1
+            if($LASTEXITCODE -ne 0){throw 'WIM inspection failed'}
+            Write-Host 'Input validated, no ISO data published.'
+          } finally {
+            if($mounted){Dismount-DiskImage -ImagePath $iso}
+            if(Test-Path -LiteralPath $iso){Remove-Item -LiteralPath $iso -Force}
+          }
