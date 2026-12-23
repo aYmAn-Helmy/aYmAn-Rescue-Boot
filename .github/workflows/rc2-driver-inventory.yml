@@ -1,0 +1,49 @@
+name: RC2 driver and build environment inventory
+on:
+  push:
+    paths:
+      - '.github/workflows/rc2-driver-inventory.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: windows-2022
+    timeout-minutes: 25
+    steps:
+      - name: Inspect Windows tools
+        shell: powershell
+        run: |
+          $ErrorActionPreference='Stop'
+          $adk=Join-Path ([Environment]::GetEnvironmentVariable('ProgramFiles(x86)')) 'Windows Kits\10\Assessment and Deployment Kit\Deployment Tools\amd64\Oscdimg\oscdimg.exe'
+          Write-Host "Oscdimg installed: $(Test-Path -LiteralPath $adk)"
+          Get-Command dism.exe,7z.exe -ErrorAction Stop | Format-Table Name,Source
+          Get-PSDrive -PSProvider FileSystem | Format-Table Name,Free
+      - name: Fetch and verify official HP WinPE 11 3.40 package
+        shell: powershell
+        run: |
+          $ErrorActionPreference='Stop'
+          $dir=Join-Path $env:RUNNER_TEMP 'rc2-hp-inventory'
+          New-Item -ItemType Directory -Path $dir|Out-Null
+          $file=Join-Path $dir 'sp173204.exe'
+          $uri='https://ftp.ext.hp.com/pub/softpaq/sp173001-173500/sp173204.exe'
+          Invoke-WebRequest -UseBasicParsing -Uri $uri -OutFile $file
+          Get-FileHash -LiteralPath $file -Algorithm SHA256 | Format-List
+          $sig=Get-AuthenticodeSignature -LiteralPath $file
+          Write-Host "Signature status: $($sig.Status)"
+          Write-Host "Signer: $($sig.SignerCertificate.Subject)"
+          if($sig.Status -ne 'Valid' -or $sig.SignerCertificate.Subject -notmatch '(?i)(HP Inc\.|Hewlett.Packard)'){throw 'HP publisher validation failed'}
+          $extract=Join-Path $dir 'extracted'
+          & 7z.exe x $file "-o$extract" -y
+          if($LASTEXITCODE -ne 0){throw 'SoftPaq could not be extracted by 7-Zip; inspect official extraction method'}
+          $infs=@(Get-ChildItem -LiteralPath $extract -Recurse -File -Filter '*.inf')
+          Write-Host "INF count: $($infs.Count)"
+          if(!$infs.Count){throw 'No extracted INF files'}
+          foreach($inf in $infs){
+            $raw=Get-Content -LiteralPath $inf.FullName -Raw
+            $class=[regex]::Match($raw,'(?im)^\s*Class\s*=\s*([^;\r\n]+)').Groups[1].Value.Trim()
+            $driverver=[regex]::Match($raw,'(?im)^\s*DriverVer\s*=\s*([^;\r\n]+)').Groups[1].Value.Trim()
+            $cat=[regex]::Matches($raw,'(?im)^\s*CatalogFile(?:\.[^=\r\n]+)?\s*=\s*([^;\r\n]+)')|ForEach-Object {$_.Groups[1].Value.Trim()}
+            Write-Host "$($inf.FullName.Substring($extract.Length+1)) | $class | $driverver | catalog=$($cat -join ',')"
+          }
+          Write-Host 'Inventory only: no drivers loaded, no redistribution, no ISO built.'
