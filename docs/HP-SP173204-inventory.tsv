@@ -1,0 +1,196 @@
+Path	Class	DriverVer	Catalog
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.1914.3\iaLPSS2_GPIO2_SKL.inf	System	04/02/2019,30.100.1914.3	iaLPSS2_GPIO2_SKL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.1914.3\iaLPSS2_I2C_SKL.inf	System	04/02/2019,30.100.1914.3	iaLPSS2_I2C_SKL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.1914.3\iaLPSS2_SPI_SKL.inf	System	04/02/2019,30.100.1914.3	iaLPSS2_SPI_SKL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.1914.3\iaLPSS2_UART2_SKL.inf	System	04/02/2019,30.100.1914.3	iaLPSS2_UART2_SKL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2020.7\iaLPSS2_GPIO2_CNL.inf	System	05/12/2020,30.100.2020.7	iaLPSS2_GPIO2_CNL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2020.7\iaLPSS2_I2C_CNL.inf	System	05/12/2020,30.100.2020.7	iaLPSS2_I2C_CNL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2020.7\iaLPSS2_SPI_CNL.inf	System	05/12/2020,30.100.2020.7	iaLPSS2_SPI_CNL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2020.7\iaLPSS2_UART2_CNL.inf	System	05/12/2020,30.100.2020.7	iaLPSS2_UART2_CNL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2129.1\iaLPSS2_GPIO2_TGL.inf	System	07/13/2021,30.100.2129.8	iaLPSS2_GPIO2_TGL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2129.1\iaLPSS2_I2C_TGL.inf	System	07/13/2021,30.100.2129.8	iaLPSS2_I2C_TGL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2129.1\iaLPSS2_SPI_TGL.inf	System	07/13/2021,30.100.2129.8	iaLPSS2_SPI_TGL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2129.1\iaLPSS2_UART2_TGL.inf	System	07/13/2021,30.100.2129.8	iaLPSS2_UART2_TGL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2133.4\iaLPSS2_GPIO2_JSL.inf	System	08/09/2021,30.100.2133.4	iaLPSS2_GPIO2_JSL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2133.4\iaLPSS2_I2C_JSL.inf	System	08/09/2021,30.100.2133.4	iaLPSS2_I2C_JSL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2133.4\iaLPSS2_SPI_JSL.inf	System	08/09/2021,30.100.2133.4	iaLPSS2_SPI_JSL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2133.4\iaLPSS2_UART2_JSL.inf	System	08/09/2021,30.100.2133.4	iaLPSS2_UART2_JSL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2229.4\iaLPSS2_GPIO2_ADL_N.inf	System	07/11/2022,30.100.2229.4	iaLPSS2_GPIO2_ADL_N.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2229.4\iaLPSS2_I2C_ADL_N.inf	System	07/11/2022,30.100.2229.4	iaLPSS2_I2C_ADL_N.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2229.4\iaLPSS2_SPI_ADL_N.inf	System	07/11/2022,30.100.2229.4	iaLPSS2_SPI_ADL_N.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2229.4\iaLPSS2_UART2_ADL_N.inf	System	07/11/2022,30.100.2229.4	iaLPSS2_UART2_ADL_N.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2417.30\iaLPSS2_GPIO2_ADL.inf	System	04/24/2024,30.100.2417.30	iaLPSS2_GPIO2_ADL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2417.30\iaLPSS2_I2C_ADL.inf	System	04/24/2024,30.100.2417.30	iaLPSS2_I2C_ADL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2417.30\iaLPSS2_SPI_ADL.inf	System	04/24/2024,30.100.2417.30	iaLPSS2_SPI_ADL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2417.30\iaLPSS2_UART2_ADL.inf	System	04/24/2024,30.100.2417.30	iaLPSS2_UART2_ADL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2418.12\iaLPSS2_GPIO2_MTL.inf	System	04/29/2024,30.100.2418.12	iaLPSS2_GPIO2_MTL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2418.12\iaLPSS2_I2C_MTL.inf	System	04/29/2024,30.100.2418.12	iaLPSS2_I2C_MTL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2418.12\iaLPSS2_I3C_MTL.inf	System	04/29/2024,30.100.2418.12	iaLPSS2_I3C_MTL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2418.12\iaLPSS2_SPI_MTL.inf	System	04/29/2024,30.100.2418.12	iaLPSS2_SPI_MTL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2418.12\iaLPSS2_UART2_MTL.inf	System	04/29/2024,30.100.2418.12	iaLPSS2_UART2_MTL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2524.32\iaLPSS2_GPIO2_LNL.inf	System	06/11/2025,30.100.2524.32	iaLPSS2_GPIO2_LNL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2524.32\iaLPSS2_I2C_LNL.inf	System	06/11/2025,30.100.2524.32	iaLPSS2_I2C_LNL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2524.32\iaLPSS2_I3C_LNL.inf	System	06/11/2025,30.100.2524.32	iaLPSS2_I3C_LNL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2524.32\iaLPSS2_SPI_LNL.inf	System	06/11/2025,30.100.2524.32	iaLPSS2_SPI_LNL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2524.32\iaLPSS2_UART2_LNL.inf	System	06/11/2025,30.100.2524.32	iaLPSS2_UART2_LNL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2529.2\iaLPSS2_GPIO2_MTL_S.inf	System	07/13/2025,30.100.2529.2	iaLPSS2_GPIO2_MTL_S.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2529.2\iaLPSS2_I2C_MTL_S.inf	System	07/13/2025,30.100.2529.2	iaLPSS2_I2C_MTL_S.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2529.2\iaLPSS2_I3C_MTL_S.inf	System	07/13/2025,30.100.2529.2	iaLPSS2_I3C_MTL_S.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2529.2\iaLPSS2_SPI_MTL_S.inf	System	07/13/2025,30.100.2529.2	iaLPSS2_SPI_MTL_S.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2529.2\iaLPSS2_UART2_MTL_S.inf	System	07/13/2025,30.100.2529.2	iaLPSS2_UART2_MTL_S.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2534.18\iaLPSS2_GPIO2_PTL.inf	System	08/18/2025,30.100.2534.18	iaLPSS2_GPIO2_PTL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2534.18\iaLPSS2_I2C_PTL.inf	System	08/18/2025,30.100.2534.18	iaLPSS2_I2C_PTL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2534.18\iaLPSS2_I3C_PTL.inf	System	08/18/2025,30.100.2534.18	iaLPSS2_I3C_PTL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2534.18\iaLPSS2_SPI_PTL.inf	System	08/18/2025,30.100.2534.18	iaLPSS2_SPI_PTL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2534.18\iaLPSS2_UART2_PTL.inf	System	08/18/2025,30.100.2534.18	iaLPSS2_UART2_PTL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2534.35\iaLPSS2_GPIO2_WCL.inf	System	08/20/2025,30.100.2534.35	iaLPSS2_GPIO2_WCL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2534.35\iaLPSS2_I2C_WCL.inf	System	08/20/2025,30.100.2534.35	iaLPSS2_I2C_WCL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2534.35\iaLPSS2_I3C_WCL.inf	System	08/20/2025,30.100.2534.35	iaLPSS2_I3C_WCL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2534.35\iaLPSS2_SPI_WCL.inf	System	08/20/2025,30.100.2534.35	iaLPSS2_SPI_WCL.cat
+WinPE10_3.40\x64_winpe10\00 - Intel Serial IO 30.100.2534.35\iaLPSS2_UART2_WCL.inf	System	08/20/2025,30.100.2534.35	iaLPSS2_UART2_WCL.cat
+WinPE10_3.40\x64_winpe10\05 - AMD_Chipset_8.03.26.2244\AMDMicroPEP\AmdMicroPEP.inf	System	12/17/2025,1.0.47.1	AmdMicroPEP.cat
+WinPE10_3.40\x64_winpe10\05 - AMD_Chipset_8.03.26.2244\DRTM\amddrtm.inf	System	11/04/2025, 1.0.19.3	amddrtm.cat
+WinPE10_3.40\x64_winpe10\05 - AMD_Chipset_8.03.26.2244\GPIO\amdgpio2.inf	System	11/10/2025,2.2.0.136	amdgpio2.cat
+WinPE10_3.40\x64_winpe10\05 - AMD_Chipset_8.03.26.2244\I2C\amdi2c.inf	System	09/09/2025,1.2.0.126	amdi2c.cat
+WinPE10_3.40\x64_winpe10\05 - AMD_Chipset_8.03.26.2244\Interface\AMDInterface.inf	System	12/04/2025, 2.0.0.26	AMDInterface.cat
+WinPE10_3.40\x64_winpe10\05 - AMD_Chipset_8.03.26.2244\NULL\plutonnull.inf	SecurityDevices	10/23/2024,1.0.0.2	plutonnull.cat
+WinPE10_3.40\x64_winpe10\05 - AMD_Chipset_8.03.26.2244\PMF\amdpmf.inf	System	03/18/2026,26.10.7.0	amdpmf.cat
+WinPE10_3.40\x64_winpe10\05 - AMD_Chipset_8.03.26.2244\PPM\AmdPpkg.inf	System	02/19/2026,8.0.0.62	AmdPpkg.cat
+WinPE10_3.40\x64_winpe10\05 - AMD_Chipset_8.03.26.2244\PSP\amdpsp.inf	SecurityDevices	01/02/2026, 5.43.0.0	amdpsp.cat
+WinPE10_3.40\x64_winpe10\06 - AMD_USB4_1.0.0.21\amdusb4cm.inf	System	08/09/2022,1.0.0.21	amdusb4cm.cat
+WinPE10_3.40\x64_winpe10\06 - AMD_USB4_1.0.0.21\amdusb4pcifilter.inf	System	03/02/2022,1.0.0.6	amdusb4pcifilter.cat
+WinPE10_3.40\x64_winpe10\06 - AMD_USB4_1.0.0.21\amdusbhubfilter.inf	USB	03/29/2022,1.0.0.6	amdusbhubfilter.cat
+WinPE10_3.40\x64_winpe10\20 - RSTe_f6_iaStorS_win8_win10_64 4.5.0.1234\iaStorS.inf	SCSIAdapter	11/20/2015,4.5.0.1234	iaStorS.cat
+WinPE10_3.40\x64_winpe10\21 - RST 14.8.2.1044\iaAHCIC.inf	HDC	12/08/2015,14.8.2.1044	iaAHCIC.cat
+WinPE10_3.40\x64_winpe10\21 - RST 14.8.2.1044\iaStorAC.inf	SCSIAdapter	12/08/2015,14.8.2.1044	iaStorAC.cat
+WinPE10_3.40\x64_winpe10\24 - RSTe_5.4.9.1005_F6_Win10_64\iaAHCI.inf	SCSIAdapter	07/10/2018,5.4.9.1004	iaAHCI.cat
+WinPE10_3.40\x64_winpe10\24 - RSTe_5.4.9.1005_F6_Win10_64\iaAHCIB.inf	SCSIAdapter	07/10/2018,5.4.9.1004	iaAHCIB.cat
+WinPE10_3.40\x64_winpe10\24 - RSTe_5.4.9.1005_F6_Win10_64\iaStorB.inf	SCSIAdapter	07/10/2018,5.4.9.1004	iaStorB.cat
+WinPE10_3.40\x64_winpe10\24 - RSTe_5.4.9.1005_F6_Win10_64\iaStorE.inf	SCSIAdapter	07/10/2018,5.4.9.1004	iaStorE.cat
+WinPE10_3.40\x64_winpe10\24 - RSTe_5.4.9.1005_F6_Win10_64\iaVROC.inf	SCSIAdapter	02/28/2018,5.4.0.1462	iaVROC.cat
+WinPE10_3.40\x64_winpe10\24 - VROC_8.0.0.4028_F6-drivers\iaStorB.inf	SCSIAdapter	11/04/2022,8.0.0.4028	iaStorB.cat
+WinPE10_3.40\x64_winpe10\24 - VROC_8.0.0.4028_F6-drivers\iaStorE.inf	SCSIAdapter	11/04/2022,8.0.0.4028	iaStorE.cat
+WinPE10_3.40\x64_winpe10\24 - VROC_9.3.0.10037\iaVROC.inf	SCSIAdapter	09/15/2025,9.3.0.10034	iaVROC.cat
+WinPE10_3.40\x64_winpe10\25 - RST 17.9.0.1007\iaAHCIC.inf	HDC	04/23/2020,17.9.0.1007	iaAHCIC.cat
+WinPE10_3.40\x64_winpe10\25 - RST 17.9.0.1007\iaStorAC.inf	SCSIAdapter	04/23/2020,17.9.0.1007	iaStorAC.cat
+WinPE10_3.40\x64_winpe10\25 - RST 17.9.0.1007\iaStorPinningComponent.inf	SoftwareComponent	04/23/2020,17.9.0.1007	iaStorPinningComponent.cat
+WinPE10_3.40\x64_winpe10\27 - RST 18.36.2.1023\iaAHCIC.inf	HDC	09/14/2021,18.36.2.1023	iaAHCIC.cat
+WinPE10_3.40\x64_winpe10\27 - RST 18.36.2.1023\iaStorAC.inf	SCSIAdapter	09/14/2021,18.36.2.1023	iaStorAC.cat
+WinPE10_3.40\x64_winpe10\27 - RST 18.36.2.1023\iaStorPinningComponent.inf	SoftwareComponent	09/14/2021,18.6.2.1023	iaStorPinningComponent.cat
+WinPE10_3.40\x64_winpe10\28 - RSTVMD 20.2.4.1019\iaStorHsaComponent.inf	SoftwareComponent	12/06/2024,20.2.4.1019	iaStorHsaComponent.cat
+WinPE10_3.40\x64_winpe10\28 - RSTVMD 20.2.4.1019\iaStorHsa_Ext.inf	Extension	12/06/2024,20.2.4.1019	iaStorHsa_Ext.cat
+WinPE10_3.40\x64_winpe10\28 - RSTVMD 20.2.4.1019\iaStorVD.inf	SCSIAdapter	12/06/2024,20.2.4.1019	iaStorVD.cat
+WinPE10_3.40\x64_winpe10\28 - RSTVMD 21.0.0.1030\iaStorHsaComponent21.inf	SoftwareComponent	09/15/2025,21.0.0.1030	iaStorHsaComponent21.cat
+WinPE10_3.40\x64_winpe10\28 - RSTVMD 21.0.0.1030\iaStorHsa_Ext21.inf	Extension	09/15/2025,21.0.0.1030	iaStorHsa_Ext21.cat
+WinPE10_3.40\x64_winpe10\28 - RSTVMD 21.0.0.1030\iaStorVD21.inf	SCSIAdapter	09/15/2025,21.0.0.1030	iaStorVD21.cat
+WinPE10_3.40\x64_winpe10\30 - SmartPqi 63.32.0.64\SmartPqi.inf	SCSIAdapter	04/14/2017,63.32.0.64	SmartPqi.cat
+WinPE10_3.40\x64_winpe10\41 - BayHubTech 1.3.101.1033\bhtpcrdr.inf	SCSIAdapter	03/15/2019,1.3.101.1033	bhtpcrdr.cat
+WinPE10_3.40\x64_winpe10\85 - AMD_RAID_9.3.3.00329\rcbottom.inf	SCSIAdapter	03/16/2026,9.3.3.00329	rcbottom.cat
+WinPE10_3.40\x64_winpe10\85 - AMD_RAID_9.3.3.00329\rccfg.inf	System	03/16/2026,9.3.3.00329	rccfg.cat
+WinPE10_3.40\x64_winpe10\85 - AMD_RAID_9.3.3.00329\rcraid.inf	SCSIAdapter	03/16/2026,9.3.3.00329	rcraid.cat
+WinPE10_3.40\x64_winpe10\network\Allied Telesis\P00U80-B2E\src\Drivers\atind60a.inf	Net	03/19/2019,214.0.0.1	atind60a.cat
+WinPE10_3.40\x64_winpe10\network\Allied Telesis\P00U80-B2H\src\Drivers\atin650f.inf	Net	08/10/2018,3.8.4.0	atin650f.cat
+WinPE10_3.40\x64_winpe10\network\broadcom\sp91977\Flat\b57nd60a.inf	Net	05/30/2018,214.0.0.0	b57nd60a.cat
+WinPE10_3.40\x64_winpe10\network\hp\P00WC1-B2R\src\Drivers\e2f68.inf	Net	02/17/2021,1.0.2.14	e2f68.cat
+WinPE10_3.40\x64_winpe10\network\hp\P00WC1-B2R\src\Drivers\rtump64x64.INF	Net	03/07/2021,10.45.0308.2021	rtump64x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\P00SF9-B2L\src\INF\e1d68x64.inf	Net	05/07/2019,12.18.9.7	e1d68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\P00SRF-B2G\src\Drivers\aqnic650.inf	Net	02/07/2020,2.1.021.0	aqnic650.cat
+WinPE10_3.40\x64_winpe10\network\intel\P00WZ2-B2Y\src\E1D\e1d68x64.inf	Net	09/29/2020,12.19.0.16	e1d68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\P00WZ2-B2Y\src\E1R\e1r68x64.inf	Net	06/15/2020,12.18.11.1	e1r68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\P00WZ2-B2Y\src\E2F\e2f68.inf	Net	09/22/2020,1.0.2.6	e2f68.cat
+WinPE10_3.40\x64_winpe10\network\intel\P00ZUE-B2G\src\Drivers\E1D\e1d68x64.inf	Net	02/10/2021,12.19.1.37	e1d68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\P00ZUE-B2G\src\Drivers\E1R\e1r68x64.inf	Net	02/23/2021,12.18.12.1	e1r68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\P00ZUE-B2G\src\Drivers\E2F\e2f68.inf	Net	02/17/2021,1.0.2.14	e2f68.cat
+WinPE10_3.40\x64_winpe10\network\intel\P00ZUE-B2V\src\Drivers\E1D\e1d.inf	Net	11/03/2022,12.19.2.50	e1d.cat
+WinPE10_3.40\x64_winpe10\network\intel\P00ZUE-B2V\src\Drivers\E1R\e1r.inf	Net	02/24/2022,13.0.14.0	e1r.cat
+WinPE10_3.40\x64_winpe10\network\intel\P011J3-B2C\src\Driver\e1d68x64.inf	Net	02/10/2021,12.19.1.37	e1d68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\P011J3-B2C\src\Driver\e1r68x64.inf	Net	02/23/2021,12.18.12.1	e1r68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\P011J3-B2C\src\Driver\e2f68.inf	Net	01/06/2021,1.0.2.13	e2f68.cat
+WinPE10_3.40\x64_winpe10\network\intel\P011J3-B2C\src\Driver\i40ea68.inf	Net	04/09/2021,1.16.62.0	i40ea68.cat
+WinPE10_3.40\x64_winpe10\network\intel\P011J3-B2C\src\Driver\i40eb68.inf	Net	04/09/2021,1.16.62.0	i40eb68.cat
+WinPE10_3.40\x64_winpe10\network\intel\P011J3-B2C\src\Driver\ixn68x64.inf	Net	03/13/2021,4.1.239.0	ixn68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\P011J3-B2C\src\Driver\ixs68x64.inf	Net	03/13/2021,4.1.239.0	ixs68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\P011J3-B2C\src\Driver\ixt68x64.inf	Net	11/25/2020,4.1.228.0	ixt68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\P011J3-B2C\src\Driver\sxa68x64.inf	Net	03/13/2021,4.1.239.0	sxa68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\P011J3-B2C\src\Driver\sxb68x64.inf	Net	03/13/2021,4.1.239.0	sxb68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\P011J3-B2C\src\Driver\vxn68x64.inf	Net	01/05/2021,2.1.230.0	vxn68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\P011J3-B2C\src\Driver\vxs68x64.inf	Net	01/05/2021,2.1.230.0	vxs68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\P012TE-B2A\src\driver\e1d.inf	Net	01/30/2022,12.19.2.45	e1d.cat
+WinPE10_3.40\x64_winpe10\network\intel\P012TE-B2A\src\driver\e1r.inf	Net	02/24/2022,13.0.14.0	e1r.cat
+WinPE10_3.40\x64_winpe10\network\intel\P012TE-B2A\src\driver\e2fn.inf	Net	02/02/2022,2.1.1.7	e2fn.cat
+WinPE10_3.40\x64_winpe10\network\intel\P012TE-B2A\src\driver\i40ea.inf	Net	03/25/2022,1.17.80.0	i40ea.cat
+WinPE10_3.40\x64_winpe10\network\intel\P012TE-B2A\src\driver\i40eb.inf	Net	03/25/2022,1.17.80.0	i40eb.cat
+WinPE10_3.40\x64_winpe10\network\intel\P012TE-B2A\src\driver\ixs.inf	Net	11/04/2021,4.1.248.0	ixs.cat
+WinPE10_3.40\x64_winpe10\network\intel\P019F9-B2D\src\Drivers\e1dn\e1dn.inf	Net	10/05/2025,20.0.3.16	e1dn.cat
+WinPE10_3.40\x64_winpe10\network\intel\P019F9-B2D\src\Drivers\e2fn\e2fn.inf	Net	09/03/2025,2.1.5.7	e2fn.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\APPS\PROSETDX\Winx64\Drivers\ansmw60e.inf	Net	09/07/2018,9.9.0.59	iansw60e.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\APPS\PROSETDX\Winx64\Drivers\anspw60e.inf	NetTrans	09/07/2018,9.9.0.59	iansw60e.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\APPS\PROSETDX\Winx64\Drivers\ifb63x64.inf	System	10/07/2016,1.19.22.0	ifb63x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\APPS\PROSETDX\Winx64\Drivers\ifcoemp.inf	SCSIAdapter	10/07/2016,1.19.22.0	ifcoemp.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\APPS\PROSETDX\Winx64\Drivers\ifcoepr.inf	NetTrans	10/07/2016,1.19.22.0	ifcoepr.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\APPS\PROSETDX\Winx64\Drivers\ifcoevb.inf	System	10/07/2016,1.19.22.0	ifcoevb.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\APPS\PROSETDX\Winx64\Drivers\ifm63x64.inf	SCSIAdapter	10/07/2016,1.19.22.0	ifm63x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\APPS\PROSETDX\Winx64\Drivers\ifp63x64.inf	NetTrans	10/07/2016,1.19.22.0	ifp63x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\APPS\PROSETDX\Winx64\Drivers\ilp60x64.inf	NetTrans	09/12/2016,1.32.0.0	ilp60x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO1000\Winx64\NDIS65\e1c65x64.inf	Net	07/25/2016,12.15.31.4	e1c65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO1000\Winx64\NDIS65\e1d65x64.inf	Net	10/10/2018,12.18.8.4	e1d65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO1000\Winx64\NDIS65\e1r65x64.inf	Net	07/03/2018,12.15.184.0	e1r65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO1000\Winx64\NDIS65\e1s65x64.inf	Net	08/04/2016,12.15.184.0	e1s65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO1000\Winx64\NDIS65\v1q65x64.inf	Net	08/02/2016,1.4.6.1	v1q65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO1000\Winx64\NDIS65\Universal\e1d65x64.inf	Net	10/10/2018,12.18.8.4	e1d65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO1000\Winx64\NDIS65\Universal\e1r65x64.inf	Net	10/10/2017,12.15.184.0	e1r65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO1000\Winx64\NDIS68\e1d68x64.inf	Net	10/04/2018,12.18.8.4	e1d68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO1000\Winx64\NDIS68\e1r68x64.inf	Net	10/05/2018,12.15.184.1	e1r68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO1000\Winx64\NDIS68\e1s68x64.inf	Net	10/08/2018,12.15.184.1	e1s68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO1000\Winx64\NDIS68\v1q68x64.inf	Net	10/10/2018,1.4.6.2	v1q68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO40GB\Winx64\NDIS65\i40ea65.inf	Net	10/24/2018,1.9.221.0	i40ea65.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO40GB\Winx64\NDIS65\i40eb65.inf	Net	10/26/2018,1.9.221.0	i40eb65.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO40GB\Winx64\NDIS65\v40e65.inf	Net	09/13/2018,1.5.86.2	v40e65.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO40GB\Winx64\NDIS65\Universal\i40eb65.inf	Net	10/26/2018,1.9.221.0	i40eb65.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO40GB\Winx64\NDIS68\i40ea68.inf	Net	11/27/2018,1.9.230.0	i40ea68.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO40GB\Winx64\NDIS68\i40eb68.inf	Net	11/27/2018,1.9.230.0	i40eb68.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PRO40GB\Winx64\NDIS68\v40e68.inf	Net	11/27/2018,1.6.215.0	v40e68.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS65\ixn65x64.inf	Net	08/24/2018,4.1.131.0	ixn65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS65\ixs65x64.inf	Net	08/24/2018,4.1.131.0	ixs65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS65\ixt65x64.inf	Net	08/24/2018,4.1.131.0	ixt65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS65\sxa65x64.inf	Net	08/24/2018,4.1.131.0	sxa65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS65\sxb65x64.inf	Net	08/24/2018,4.1.131.0	sxb65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS65\vxn65x64.inf	Net	09/25/2018,2.1.133.0	vxn65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS65\vxs65x64.inf	Net	09/25/2018,2.1.133.0	vxs65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS65\Universal\ixn65x64.inf	Net	08/24/2018,4.1.131.0	ixn65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS65\Universal\ixs65x64.inf	Net	08/24/2018,4.1.131.0	ixs65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS65\Universal\ixt65x64.inf	Net	08/24/2018,4.1.131.0	ixt65x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS68\ixn68x64.inf	Net	10/03/2018,4.1.143.0	ixn68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS68\ixs68x64.inf	Net	10/03/2018,4.1.143.0	ixs68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS68\ixt68x64.inf	Net	10/03/2018,4.1.143.0	ixt68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS68\sxa68x64.inf	Net	10/03/2018,4.1.143.0	sxa68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS68\sxb68x64.inf	Net	10/03/2018,4.1.143.0	sxb68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS68\vxn68x64.inf	Net	10/03/2018,2.1.138.0	vxn68x64.cat
+WinPE10_3.40\x64_winpe10\network\intel\sp95480\PROXGB\Winx64\NDIS68\vxs68x64.inf	Net	10/03/2018,2.1.138.0	vxs68x64.cat
+WinPE10_3.40\x64_winpe10\network\Intel_Ethernet_20.0.3.24_P019F9-B2G\e1dn\e1dn.inf	Net	12/01/2025,20.0.3.24	e1dn.cat
+WinPE10_3.40\x64_winpe10\network\Intel_Ethernet_20.0.3.24_P019F9-B2G\e2fn\e2fn.inf	Net	09/03/2025,2.1.5.7	e2fn.cat
+WinPE10_3.40\x64_winpe10\network\Intel_WLAN_24.10.0.4_P019YE-B2B\Netwtw08.INF	net	11/11/2025,24.10.0.4	Netwtw08.cat
+WinPE10_3.40\x64_winpe10\network\Intel_WLAN_24.10.0.4_P019YE-B2B\Netwtw6e.INF	net	11/11/2025,24.10.0.4	Netwtw6e.cat
+WinPE10_3.40\x64_winpe10\network\Intel_WLAN_24.10.0.4_P019YE-B2B\WifiDrv08Customizations.inf	Extension	11/11/2025,24.10.0.4	WifiDrv08Customizations.cat
+WinPE10_3.40\x64_winpe10\network\MediaTek_3.5.0.113_P01AGE-B2D\7902\mtkwl6ex.inf	Net	01/16/2026, 3.05.00.1380	mtkwl6ex.cat
+WinPE10_3.40\x64_winpe10\network\MediaTek_3.5.0.113_P01AGE-B2D\7920\mtkwl6ex.inf	Net	01/16/2026, 3.05.00.1380	mtkwl6ex.cat
+WinPE10_3.40\x64_winpe10\network\MediaTek_3.5.0.113_P01AGE-B2D\7921\mtkwl6ex.inf	Net	09/19/2025, 3.00.01.1337	mtkwl6ex.cat
+WinPE10_3.40\x64_winpe10\network\MediaTek_3.5.0.113_P01AGE-B2D\7922\mtkwl6ex.inf	Net	01/16/2026, 3.05.00.1380	mtkwl6ex.cat
+WinPE10_3.40\x64_winpe10\network\MediaTek_3.5.0.113_P01AGE-B2D\7925\mtkwecx.inf	Net	12/06/2025,5.7.0.5115	mtkwecx.cat
+WinPE10_3.40\x64_winpe10\network\realtek\P0148S-B2N\src\Drivers\rt68cx21x64.inf	Net	06/13/2023,1168.014.0613.2023	rt68cx21x64.cat
+WinPE10_3.40\x64_winpe10\network\realtek\P0148S-B2N\src\Drivers\rt68dcx21x64.inf	Net	06/13/2023,1166.014.0613.2023	rt68dcx21x64.cat
+WinPE10_3.40\x64_winpe10\network\realtek\P0148S-B2N\src\Drivers\rtvdevw10x64.inf	RealManage	04/06/2023,10.007.0406.2023	rtvdevw10x64.cat
+WinPE10_3.40\x64_winpe10\network\realtek\P0148S-B2N\src\Drivers\rtvdevx64_ext.inf	Extension	04/14/2020,1.001.0414.2020	rtvdevx64_ext.cat
+WinPE10_3.40\x64_winpe10\network\realtek\P015VV-B2Z\src\Drivers\rtu53cx22x64.inf	Net	01/13/2026,1153.22.0113.2026	rtu53cx22x64.cat
+WinPE10_3.40\x64_winpe10\network\realtek\P015VV-B2Z\src\Drivers\rtu56cx22x64.inf	Net	01/13/2026,1156.22.0113.2026	rtu56cx22x64.cat
+WinPE10_3.40\x64_winpe10\network\realtek\P015VV-B2Z\src\Drivers\rtux64_000b_ext.INF	Extension	06/08/2022,10.54.0.11	rtux64_ext.cat
+WinPE10_3.40\x64_winpe10\network\realtek\sp87568\WIN10\NDIS6\64\rt640x64.inf	Net	10/03/2017,10.023.1003.2017	rt640x64.cat
+WinPE10_3.40\x64_winpe10\network\realtek\sp87568\WIN10\NDIS6\64\rtvdevx64.inf	Multifunction	11/08/2017,1.1.1108.2017	rtvdevx64.cat
+WinPE10_3.40\x64_winpe10\network\realtek\sp95158\WIN10\64\rt640x64.inf	Net	08/28/2018,10.031.0828.2018	rt640x64.cat
+WinPE10_3.40\x64_winpe10\network\RTK_WLAN_1.0.0.276_P018QQ-B2M\netrtwlane.inf	Net	11/05/2025,2024.10.231.0	netrtwlane.cat
+WinPE10_3.40\x64_winpe10\network\RTK_WLAN_1.0.0.276_P018QQ-B2M\netrtwlane02.inf	Net	05/26/2019,2024.0.4.208	netrtwlane02.cat
+WinPE10_3.40\x64_winpe10\network\RTK_WLAN_1.0.0.276_P018QQ-B2M\netrtwlane6.inf	Net	09/02/2024,6001.10.356.3	netrtwlane6.cat
+WinPE10_3.40\x64_winpe10\network\RTK_WLAN_1.0.0.276_P018QQ-B2M\netrtwlane601.inf	Net	10/27/2025,6001.15.161.600	netrtwlane601.cat
+WinPE10_3.40\x64_winpe10\network\RTK_WLAN_1.0.0.276_P018QQ-B2M\netrtwlane602.inf	Net	11/20/2025,6001.16.173.0	netrtwlane602.cat
+WinPE10_3.40\x64_winpe10\network\RTK_WLAN_1.0.0.276_P018QQ-B2M\netrtwlane63.inf	Net	12/09/2025,6101.19.135.0	netrtwlane63.cat
+WinPE10_3.40\x64_winpe10\network\RTK_WLAN_1.0.0.276_P018QQ-B2M\netrtwlane711.inf	Net	12/11/2025,6102.24.138.610	netrtwlane711.cat

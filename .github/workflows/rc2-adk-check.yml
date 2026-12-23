@@ -1,0 +1,47 @@
+name: RC2 ADK Deployment Tools check
+on:
+  push:
+    paths:
+      - '.github/workflows/rc2-adk-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  adk:
+    runs-on: windows-2022
+    timeout-minutes: 30
+    steps:
+      - name: Install official ADK Deployment Tools if missing
+        shell: powershell
+        run: |
+          $ErrorActionPreference='Stop'
+          $base=Join-Path ([Environment]::GetEnvironmentVariable('ProgramFiles(x86)')) 'Windows Kits\10\Assessment and Deployment Kit\Deployment Tools'
+          $oscdimg=Join-Path $base 'amd64\Oscdimg\oscdimg.exe'
+          if(!(Test-Path -LiteralPath $oscdimg)){
+            $setup=Join-Path $env:RUNNER_TEMP 'adksetup.exe'
+            Invoke-WebRequest -UseBasicParsing -Uri 'https://go.microsoft.com/fwlink/?linkid=2289980' -OutFile $setup
+            $sig=Get-AuthenticodeSignature -LiteralPath $setup
+            if($sig.Status -ne 'Valid' -or $sig.SignerCertificate.Subject -notmatch 'Microsoft Corporation'){throw 'Microsoft installer signature not valid'}
+            Get-FileHash -LiteralPath $setup -Algorithm SHA256 | Format-List
+            $p=Start-Process -FilePath $setup -ArgumentList '/quiet /norestart /features OptionId.DeploymentTools' -PassThru -Wait
+            if($p.ExitCode -ne 0){throw "ADK install exit $($p.ExitCode)"}
+          }
+          if(!(Test-Path -LiteralPath $oscdimg)){throw 'Oscdimg missing after installation'}
+          (Get-Item -LiteralPath $oscdimg).VersionInfo | Format-List FileVersion,ProductVersion
+          $source=Join-Path $env:RUNNER_TEMP 'iso-smoke-source'
+          $iso=Join-Path $env:RUNNER_TEMP 'iso-smoke.iso'
+          New-Item -ItemType Directory -Path $source | Out-Null
+          Set-Content -LiteralPath (Join-Path $source 'test.txt') -Value 'RC2 tool smoke test' -Encoding Ascii
+          & $oscdimg -u1 -udfver102 -lRC2TEST $source $iso
+          if($LASTEXITCODE -ne 0 -or !(Test-Path -LiteralPath $iso)){throw 'Oscdimg smoke test failed'}
+          Get-FileHash -LiteralPath $iso -Algorithm SHA256 | Format-List
+          $mounted=$false
+          try {
+            $disk=Mount-DiskImage -ImagePath $iso -PassThru
+            $mounted=$true
+            $vol=@($disk|Get-Volume|Where-Object DriveLetter)
+            if($vol.Count -ne 1){throw 'Expected one mounted volume'}
+            $test=Join-Path ($vol[0].DriveLetter+':\') 'test.txt'
+            if((Get-Content -LiteralPath $test -Raw).Trim() -ne 'RC2 tool smoke test'){throw 'ISO round-trip mismatch'}
+            Write-Host 'Oscdimg smoke test PASS (data ISO only, not a boot test)'
+          } finally {if($mounted){Dismount-DiskImage -ImagePath $iso}}
